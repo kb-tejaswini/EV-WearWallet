@@ -4,7 +4,7 @@
 
 This repository holds the clickable prototype built for the *New Product Development & Design* course project at IIM Ranchi (MBA-BA 2025–27).
 
-**Live demo:** https://YOUR-USERNAME.github.io/wearwallet-prototype/
+**Live demo:** https://kb-tejaswini.github.io/wearwallet-prototype/
 
 ![App screens](images/app-screens.png)
 
