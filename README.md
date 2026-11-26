@@ -2,7 +2,7 @@
 
 **WearWallet** is a pay-as-you-wear EV battery warranty and app. It shows what every charge, trip and parked hour costs your battery in rupees, rewards careful use with Health Credits, charges a small top-up for heavy use (the warranty is never voided), and produces a verified Wear Statement for resale.
 
-This repository holds the clickable prototype built for the *New Product Development & Design* course project at IIM Ranchi (MBA-BA 2025–27).
+This repository holds the clickable prototype.
 
 **Live demo:** https://kb-tejaswini.github.io/wearwallet-prototype/
 
