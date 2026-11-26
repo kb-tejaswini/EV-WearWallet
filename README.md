@@ -4,7 +4,7 @@
 
 This repository holds the clickable prototype.
 
-**Live demo:** https://kb-tejaswini.github.io/wearwallet-prototype/
+**Live demo:** https://kb-tejaswini.github.io/EV-WearWallet/
 
 ![App screens](images/app-screens.png)
 
